@@ -1,1 +1,1 @@
-[[[Format of JSON for Media Library (ver 1.0)]]]
+[[Format of JSON for Media Library (ver 1.0)]]
