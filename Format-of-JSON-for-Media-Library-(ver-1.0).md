@@ -1,0 +1,28 @@
+
+
+    {
+      "version" ："1.0",
+      "mediaList" : [
+        {
+          "id": "some_unique_id",
+          "title": "the_title_of_the_item",
+          "type": "type", // "movie", "television" ...
+          "date": "YYYY[MM[DD]]",
+          "role": "the_role_played",
+          "director": "names_of_the_directors",
+          "producer": "names_of_the_producers",
+          "sources": [
+            { // either target or playlist should exist or both
+              "name" : "name_of_the_source",
+              "target" : "link_to_the_main_page",  // optional
+              "playlist": [                        // optional
+                 "title_of_track1" : "url_of_track1",
+                 ...
+              ]
+            },
+            ...
+          ]
+        },
+        ...
+     ]
+    }
