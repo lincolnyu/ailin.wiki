@@ -11,8 +11,8 @@
           "role": "the_role_played",
           "director": "names_of_the_directors",
           "producer": "names_of_the_producers",
-          "songs": [
-             "bgm": "link_to_background_music",
+          "songs": [   // optional, music playlist
+             "bgm": "link_to_background_music",  // if there are multiple this points to the background music
              ...
           ]
           "sources": [
