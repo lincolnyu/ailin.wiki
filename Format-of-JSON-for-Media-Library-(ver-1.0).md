@@ -26,7 +26,7 @@
             },
             ...
           ],
-          "sourceCompleteness", "false"
+          "sourceCompleteness", "false" // optional, "true" (default), "false" or comments 
         },
         ...
      ]
