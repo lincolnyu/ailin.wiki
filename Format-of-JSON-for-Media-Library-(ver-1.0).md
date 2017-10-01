@@ -9,8 +9,8 @@
           "type": "type", // "movie", "television" ...
           "date": "YYYY[MM[DD]]",
           "role": "the_role_played",
-          "director": "names_of_the_directors",
-          "producer": "names_of_the_producers",
+          "director": "the_names_of_the_directors",
+          "producer": "the_names_of_the_producers",
           "songs": [   // optional, music playlist
              "bgm": "link_to_background_music",  // if there are multiple this points to the background music
              ...
