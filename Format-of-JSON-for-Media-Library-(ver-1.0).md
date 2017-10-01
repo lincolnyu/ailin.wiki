@@ -11,7 +11,10 @@
           "role": "the_role_played",
           "director": "names_of_the_directors",
           "producer": "names_of_the_producers",
-          "bgm": "link_to_the_background_music",
+          "songs": [
+             "bgm": "link_to_background_music",
+             ...
+          ]
           "sources": [
             { // either target or playlist should exist or both
               "name" : "name_of_the_source",
