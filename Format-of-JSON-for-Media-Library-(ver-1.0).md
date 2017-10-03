@@ -26,7 +26,10 @@
             },
             ...
           ],
-          "sourceCompleteness", "false" // optional, "true" (default), "false" or comments 
+          "sourceRemarks", "unavailable" // Optional. Default is null/empty.
+                                         // "unavailable" will be translated to a pre-defined message with author's email.
+                                         // Quick comments in which '告知作者' will be attached with author's email link
+                                         // Comments containing XAML are supported to be parsed to generate UI
         },
         ...
      ]
