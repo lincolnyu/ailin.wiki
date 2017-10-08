@@ -11,6 +11,10 @@
           "role": "the_role_played",
           "director": "the_names_of_the_directors",
           "producer": "the_names_of_the_producers",
+          "playwright": "the_names_of_the_playwrights",
+          "adaptedFrom": "fropm_which_its_adapted",
+          "remarks": "descriptions_about_this_play",
+          "link": "link_to_profile_or_descriptive_page",
           "songs": [   // optional, music playlist
              "bgm": "link_to_background_music",  // if there are multiple this points to the background music
              ...
