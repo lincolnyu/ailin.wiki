@@ -1,6 +1,6 @@
   
 
-The following is the code used to pick up media list XAML elements from the previous version of MainWindow.xaml and convert them to corresponding JSON data representation with some manual correction afterwards.
+The following is the code used to pick up media list XAML elements from the previous version of MainWindow.xaml and convert them to corresponding JSON data representation with some manual correction afterwards. Can check out such a XAML file from 7dc6e8e8b26c9116799f946958fb30c706092385
 
     using System;
     using System.IO;
